@@ -2,7 +2,7 @@
 
 **Dashboard interactivo sobre las centrales eléctricas del mundo** · Tarea 4 — Comunicación de resultados mediante dashboard interactivo
 
-🔗 **Dashboard publicado:** [ENLACE_STREAMLIT](ENLACE_STREAMLIT)
+🔗 **Dashboard publicado:** https://dashboard-centrales-electricas-5a3w392w2aarrcqknzav2q.streamlit.app/ 
 
 ## Descripción del proyecto
 
@@ -31,8 +31,8 @@ El dashboard tiene filtros por tipo de energía, país y tamaño de la central. 
 1. Instala Python 3.10 o superior.
 2. Descarga o clona este repositorio:
    ```bash
-   git clone ENLACE_GITHUB
-   cd NOMBRE_DEL_REPOSITORIO
+   git clone (https://github.com/juanpal88/dashboard-centrales-electricas.git)
+   cd dashboard-centrales-electricas
    ```
 3. Instala las librerías:
    ```bash
